@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Мой кабинет</h2>
+<ul>
+    {% for course in courses %}
+        <li><a href="/courses/{{ course.id }}/">{{ course.name }}</a></li>
+    {% empty %}
+        <li>Нет курсов</li>
+    {% endfor %}
+</ul>
+{% endblock %}
